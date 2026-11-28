@@ -1,0 +1,601 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1388" height="780" viewBox="0 0 1388 780" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="1388" height="780" rx="22" fill="#2b2e34"/>
+<rect x="12" y="12" width="1364" height="756" rx="16" fill="#e9ebee" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+<text x="36" y="70" font-size="30" font-weight="800" fill="#fff" letter-spacing="1">TRAKTOR <tspan font-weight="300">KEYBOARD MAP</tspan></text>
+<text x="1352" y="70" text-anchor="end" font-size="15" fill="#aeb3ba">key = main function   ·   yellow = with Shift   ·   cyan = with Ctrl</text>
+<g transform="translate(36.0,120)">
+<rect y="3" width="105.6" height="58" rx="8" fill="#0e0f12"/>
+<rect width="105.6" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">esc</text>
+</g>
+<g transform="translate(148.6,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F1</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 1</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 1</text>
+</g>
+<g transform="translate(240.1,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F2</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 2</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 2</text>
+</g>
+<g transform="translate(331.6,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F3</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 3</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 3</text>
+</g>
+<g transform="translate(423.1,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F4</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 4</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 4</text>
+</g>
+<g transform="translate(514.5,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F5</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 5</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 5</text>
+</g>
+<g transform="translate(606.0,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F6</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 6</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 6</text>
+</g>
+<g transform="translate(697.5,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F7</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 7</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 7</text>
+</g>
+<g transform="translate(789.0,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F8</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 8</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 8</text>
+</g>
+<g transform="translate(880.5,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F9</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 9</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 9</text>
+</g>
+<g transform="translate(971.9,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F10</text>
+<text x="76.5" y="20" text-anchor="end" font-size="11.5" font-weight="700" fill="#fff">FAV 10</text>
+<text x="76.5" y="48" text-anchor="end" font-size="11.5" font-weight="700" fill="#ffe14a">+FAV 10</text>
+</g>
+<g transform="translate(1063.4,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F11</text>
+</g>
+<g transform="translate(1154.9,120)">
+<rect y="3" width="84.5" height="58" rx="8" fill="#0e0f12"/>
+<rect width="84.5" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">F12</text>
+</g>
+<g transform="translate(1246.4,120)">
+<rect y="3" width="105.6" height="58" rx="8" fill="#0e0f12"/>
+<rect width="105.6" height="58" rx="8" fill="#1d1f24"/>
+<text x="9" y="20" font-size="13" fill="#d9dce1">⏏</text>
+</g>
+<g transform="translate(36.0,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">`</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">~</text>
+</g>
+<g transform="translate(127.5,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">1</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">!</text>
+<rect x="8.7" y="53.5" width="67.0" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1/4 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 1</text>
+</g>
+<g transform="translate(219.0,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">2</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">@</text>
+<rect x="8.7" y="53.5" width="67.0" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1/2 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 2</text>
+</g>
+<g transform="translate(310.4,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">3</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">#</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 3</text>
+</g>
+<g transform="translate(401.9,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">4</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">$</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">2 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 4</text>
+</g>
+<g transform="translate(493.4,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">5</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">%</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">4 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 5</text>
+</g>
+<g transform="translate(584.9,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">6</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">^</text>
+<rect x="8.7" y="53.5" width="67.0" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1/4 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 1</text>
+</g>
+<g transform="translate(676.4,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">7</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">&amp;</text>
+<rect x="8.7" y="53.5" width="67.0" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1/2 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 2</text>
+</g>
+<g transform="translate(767.9,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">8</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">*</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">1 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 3</text>
+</g>
+<g transform="translate(859.3,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">9</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">(</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">2 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 4</text>
+</g>
+<g transform="translate(950.8,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">0</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#ffffff" fill-opacity="0.7">)</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">4 LOOP</text>
+<rect x="19.4" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE 5</text>
+</g>
+<g transform="translate(1042.3,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">-</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">_</text>
+</g>
+<g transform="translate(1133.8,191.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">=</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">+</text>
+</g>
+<g transform="translate(1225.3,191.0)">
+<rect y="3" width="126.7" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="126.7" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="124.7" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">delete</text>
+<rect x="44.1" y="53.5" width="38.5" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="63.4" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">PLAY</text>
+<rect x="40.5" y="34.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="63.4" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="63.4" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">UNDO</text>
+</g>
+<g transform="translate(36.0,296.0)">
+<rect y="3" width="126.7" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="126.7" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="124.7" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">tab</text>
+</g>
+<g transform="translate(169.7,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">Q</text>
+<g transform="translate(42.2,46.1)"><circle r="11" fill="#fff"/></g>
+<rect x="49.0" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="63.7" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">REL</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE</text>
+</g>
+<g transform="translate(261.2,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">W</text>
+<g transform="translate(42.2,46.1)"><path d="M-14 -12 L2 0 L-14 12 Z" fill="#fff"/><rect x="5" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="12" y="-12" width="4" height="24" rx="1" fill="#fff"/></g>
+<rect x="49.0" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="63.7" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ABS</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">PLAY/PAUSE</text>
+</g>
+<g transform="translate(352.7,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">E</text>
+<g transform="translate(42.2,46.1)"><path d="M-2 -13 L-17 0 L-2 13 Z" fill="#fff"/><rect x="2" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="9" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="16" y="-12" width="4" height="24" rx="1" fill="#fff"/></g>
+<rect x="42.4" y="10.5" width="36.0" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="60.5" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">FINE</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEAT JUMP</text>
+</g>
+<g transform="translate(444.2,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">R</text>
+<g transform="translate(42.2,46.1)"><rect x="-20" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="-13" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="-6" y="-12" width="4" height="24" rx="1" fill="#fff"/><path d="M2 -13 L17 0 L2 13 Z" fill="#fff"/></g>
+<rect x="42.4" y="10.5" width="36.0" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="60.5" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">FINE</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEAT JUMP</text>
+</g>
+<g transform="translate(535.7,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">T</text>
+<g transform="translate(42.2,46.1)"><path d="M-12 -8 H6 A9 9 0 0 1 6 10 H-10" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 3 L-11 10 L-5 17" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEND BACK</text>
+</g>
+<g transform="translate(627.1,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">Y</text>
+<g transform="translate(42.2,46.1)"><path d="M12 12 H-6 A9 9 0 0 1 -6 -6 H10" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -13 L11 -6 L4 1" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="49.0" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="63.7" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">KEY</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEND FWD</text>
+</g>
+<g transform="translate(718.6,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">U</text>
+<g transform="translate(42.2,46.1)"><path d="M-12 -2 A12 12 0 0 1 9 -8" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -13 L10 -8 L3 -3" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2 A12 12 0 0 1 -9 8" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 13 L-10 8 L-3 3" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="29.4" y="10.5" width="49.1" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="54.0" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">MASTER</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">SYNC</text>
+</g>
+<g transform="translate(810.1,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">I</text>
+<rect x="-2.0" y="53.5" width="88.4" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ADJUST GRID</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">TOP</text>
+</g>
+<g transform="translate(901.6,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">O</text>
+<rect x="30.1" y="53.5" width="24.3" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">÷2</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">IN</text>
+</g>
+<g transform="translate(993.1,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">P</text>
+<rect x="30.1" y="53.5" width="24.3" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">×2</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">OUT</text>
+</g>
+<g transform="translate(1084.6,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="84.5" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">[</text>
+<rect x="15.9" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.2" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ACTIVE</text>
+<text x="42.2" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">4 BEAT</text>
+</g>
+<g transform="translate(1176.0,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">]</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">}</text>
+</g>
+<g transform="translate(1267.5,296.0)">
+<rect y="3" width="84.5" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="84.5" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="82.5" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">\</text>
+<text x="74.5" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">|</text>
+</g>
+<g transform="translate(36.0,401.0)">
+<rect y="3" width="148.7" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="148.7" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="146.7" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">caps lock</text>
+</g>
+<g transform="translate(191.7,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">A</text>
+<g transform="translate(42.5,46.1)"><circle r="11" fill="#fff"/></g>
+<rect x="49.4" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="64.2" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">REL</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">CUE</text>
+</g>
+<g transform="translate(283.7,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">S</text>
+<g transform="translate(42.5,46.1)"><path d="M-14 -12 L2 0 L-14 12 Z" fill="#fff"/><rect x="5" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="12" y="-12" width="4" height="24" rx="1" fill="#fff"/></g>
+<rect x="49.4" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="64.2" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ABS</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">PLAY/PAUSE</text>
+</g>
+<g transform="translate(375.6,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">D</text>
+<g transform="translate(42.5,46.1)"><path d="M-2 -13 L-17 0 L-2 13 Z" fill="#fff"/><rect x="2" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="9" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="16" y="-12" width="4" height="24" rx="1" fill="#fff"/></g>
+<rect x="42.9" y="10.5" width="36.0" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="60.9" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">FINE</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEAT JUMP</text>
+</g>
+<g transform="translate(467.6,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">F</text>
+<g transform="translate(42.5,46.1)"><rect x="-20" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="-13" y="-12" width="4" height="24" rx="1" fill="#fff"/><rect x="-6" y="-12" width="4" height="24" rx="1" fill="#fff"/><path d="M2 -13 L17 0 L2 13 Z" fill="#fff"/></g>
+<rect x="42.9" y="10.5" width="36.0" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="60.9" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">FINE</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEAT JUMP</text>
+</g>
+<g transform="translate(559.6,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">G</text>
+<g transform="translate(42.5,46.1)"><path d="M-12 -8 H6 A9 9 0 0 1 6 10 H-10" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-5 3 L-11 10 L-5 17" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEND BACK</text>
+</g>
+<g transform="translate(651.5,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">H</text>
+<g transform="translate(42.5,46.1)"><path d="M12 12 H-6 A9 9 0 0 1 -6 -6 H10" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -13 L11 -6 L4 1" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="49.4" y="10.5" width="29.5" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="64.2" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">KEY</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="0.3">BEND FWD</text>
+</g>
+<g transform="translate(743.5,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">J</text>
+<g transform="translate(42.5,46.1)"><path d="M-12 -2 A12 12 0 0 1 9 -8" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -13 L10 -8 L3 -3" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2 A12 12 0 0 1 -9 8" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 13 L-10 8 L-3 3" stroke="#fff" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="29.9" y="10.5" width="49.1" height="17.5" rx="8.8" fill="#000" fill-opacity="0.42"/><text x="54.4" y="24.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">MASTER</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">SYNC</text>
+</g>
+<g transform="translate(835.4,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">K</text>
+<rect x="-1.7" y="53.5" width="88.4" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.5" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ADJUST GRID</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">TOP</text>
+</g>
+<g transform="translate(927.4,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">L</text>
+<rect x="30.4" y="53.5" width="24.3" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.5" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">÷2</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">IN</text>
+</g>
+<g transform="translate(1019.4,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">;</text>
+<rect x="30.4" y="53.5" width="24.3" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.5" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">×2</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">OUT</text>
+</g>
+<g transform="translate(1111.3,401.0)">
+<rect y="3" width="85.0" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.0" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">&#x27;</text>
+<rect x="16.1" y="53.5" width="52.8" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.5" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ACTIVE</text>
+<text x="42.5" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">4 BEAT</text>
+</g>
+<g transform="translate(1203.3,401.0)">
+<rect y="3" width="148.7" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="148.7" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="146.7" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">return</text>
+<rect x="55.1" y="53.5" width="38.5" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="74.3" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">SIZE</text>
+<rect x="58.6" y="34.5" width="31.4" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="74.3" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">D/W</text>
+<text x="74.3" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="0.3">RECORD</text>
+</g>
+<g transform="translate(36.0,506.0)">
+<rect y="3" width="192.3" height="98.0" rx="9" fill="#c9ac17"/>
+<rect width="192.3" height="98.0" rx="9" fill="#f3d22b"/>
+<rect x="1" y="1" width="190.3" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="23" font-size="15" font-weight="500" fill="#1a1a1a" fill-opacity="0.9">shift</text>
+</g>
+<g transform="translate(235.3,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="85.4" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">Z</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 1</text>
+</g>
+<g transform="translate(327.7,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="85.4" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">X</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 2</text>
+</g>
+<g transform="translate(420.2,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="85.4" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">C</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 3</text>
+</g>
+<g transform="translate(512.6,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#1a8a3a"/>
+<rect width="85.4" height="98.0" rx="9" fill="#22a447"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">V</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 4</text>
+</g>
+<g transform="translate(605.1,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">B</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 1</text>
+</g>
+<g transform="translate(697.5,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">N</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 2</text>
+</g>
+<g transform="translate(789.9,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">M</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 3</text>
+</g>
+<g transform="translate(882.4,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#173d7d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#1f4e9e"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#ffffff" fill-opacity="0.9">,</text>
+<rect x="19.9" y="39.5" width="45.6" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="54.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CLEAR</text>
+<text x="42.7" y="74.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">TRIGGER</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">SLOT 4</text>
+</g>
+<g transform="translate(974.8,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#43474d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#5b6068"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">.</text>
+<text x="75.4" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">&gt;</text>
+<rect x="9.2" y="53.5" width="67.0" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ZOOM OUT</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">LAYOUT +</text>
+</g>
+<g transform="translate(1067.3,506.0)">
+<rect y="3" width="85.4" height="98.0" rx="9" fill="#43474d"/>
+<rect width="85.4" height="98.0" rx="9" fill="#5b6068"/>
+<rect x="1" y="1" width="83.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="25" font-size="17" font-weight="500" fill="#d9dce1" fill-opacity="0.9">/</text>
+<text x="75.4" y="22" text-anchor="end" font-size="14" fill="#d9dce1" fill-opacity="0.7">?</text>
+<rect x="12.8" y="53.5" width="59.9" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="68.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffe14a" letter-spacing="0.4">ZOOM IN</text>
+<rect x="2.1" y="34.5" width="81.3" height="18.5" rx="9.2" fill="#000" fill-opacity="0.42"/><text x="42.7" y="49.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">RESET ZOOM</text>
+<text x="42.7" y="88.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="0.3">LAYOUT −</text>
+</g>
+<g transform="translate(1159.7,506.0)">
+<rect y="3" width="192.3" height="98.0" rx="9" fill="#c9ac17"/>
+<rect width="192.3" height="98.0" rx="9" fill="#f3d22b"/>
+<rect x="1" y="1" width="190.3" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="23" font-size="15" font-weight="500" fill="#1a1a1a" fill-opacity="0.9">shift</text>
+</g>
+<g transform="translate(36.0,611.0)">
+<rect y="3" width="86.4" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="86.4" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="84.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="23" font-size="15" font-weight="500" fill="#d9dce1" fill-opacity="0.9">fn</text>
+</g>
+<g transform="translate(129.4,611.0)">
+<rect y="3" width="86.4" height="98.0" rx="9" fill="#27a9b8"/>
+<rect width="86.4" height="98.0" rx="9" fill="#3fd0e0"/>
+<rect x="1" y="1" width="84.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#1a1a1a" fill-opacity="0.9">control</text>
+</g>
+<g transform="translate(222.8,611.0)">
+<rect y="3" width="86.4" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="86.4" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="84.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">option</text>
+</g>
+<g transform="translate(316.2,611.0)">
+<rect y="3" width="108.0" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="108.0" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="106.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">command</text>
+</g>
+<g transform="translate(431.3,611.0)">
+<rect y="3" width="432.1" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="432.1" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="430.1" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+</g>
+<g transform="translate(431.3,611)"><rect x="16" y="34.0" width="104" height="30" rx="6" fill="#22a447"/><text x="68" y="55.0" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">DECK A</text><rect x="312.1" y="34.0" width="104" height="30" rx="6" fill="#1f4e9e"/><text x="364.1" y="55.0" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">DECK B</text><text x="216.0" y="55.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing="1">BROWSE TOGGLE</text></g>
+<g transform="translate(870.3,611.0)">
+<rect y="3" width="108.0" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="108.0" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="106.0" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">command</text>
+</g>
+<g transform="translate(985.3,611.0)">
+<rect y="3" width="86.4" height="98.0" rx="9" fill="#0e0f12"/>
+<rect width="86.4" height="98.0" rx="9" fill="#1d1f24"/>
+<rect x="1" y="1" width="84.4" height="44.1" rx="8" fill="#fff" fill-opacity="0.06"/>
+<text x="10" y="22" font-size="14" font-weight="500" fill="#d9dce1" fill-opacity="0.9">option</text>
+</g>
+<g transform="translate(1078.8,663.5)"><rect y="2" width="86.4" height="45.5" rx="7" fill="#0e0f12"/><rect width="86.4" height="45.5" rx="7" fill="#1d1f24"/><text x="43.2" y="27.8" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">◀  TREE</text></g>
+<g transform="translate(1172.2,611.0)"><rect y="2" width="86.4" height="45.5" rx="7" fill="#0e0f12"/><rect width="86.4" height="45.5" rx="7" fill="#1d1f24"/><text x="43.2" y="27.8" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">▲  LIST</text></g>
+<g transform="translate(1172.2,663.5)"><rect y="2" width="86.4" height="45.5" rx="7" fill="#0e0f12"/><rect width="86.4" height="45.5" rx="7" fill="#1d1f24"/><text x="43.2" y="27.8" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">▼  LIST</text></g>
+<g transform="translate(1265.6,663.5)"><rect y="2" width="86.4" height="45.5" rx="7" fill="#0e0f12"/><rect width="86.4" height="45.5" rx="7" fill="#1d1f24"/><text x="43.2" y="27.8" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">▶  TREE</text></g>
+<rect x="36" y="730" width="22" height="22" rx="5" fill="#22a447"/><text x="68" y="746" font-size="15" fill="#e6e8eb">Deck A (track)  ·  Z–V: Deck C sample slots</text>
+<rect x="436" y="730" width="22" height="22" rx="5" fill="#1f4e9e"/><text x="468" y="746" font-size="15" fill="#e6e8eb">Deck B (track)  ·  B–,: Deck D sample slots</text>
+<g><rect x="836.0" y="730.0" width="66.4" height="20.0" rx="10.0" fill="#000" fill-opacity="0.42"/><text x="869.2" y="746.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe14a" letter-spacing="0.4">SHIFT +</text><text x="916" y="746" font-size="15" fill="#e6e8eb">hold shift</text><rect x="1011.0" y="730.0" width="58.4" height="20.0" rx="10.0" fill="#000" fill-opacity="0.42"/><text x="1040.2" y="746.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5fe4f2" letter-spacing="0.4">CTRL +</text><text x="1084" y="746" font-size="15" fill="#e6e8eb">hold control</text></g>
+</svg>
